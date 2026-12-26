@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat Arla AI</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .chat-box {
+      max-width: 650px;
+      margin: 30px auto;
+      padding: 25px;
+      background: #202b49;
+      border-radius: 20px;
+    }
+    #messages {
+      min-height: 250px;
+      text-align: left;
+      margin-bottom: 20px;
+    }
+    #messages p {
+      padding: 12px;
+      background: #303e63;
+      border-radius: 12px;
+      margin: 10px 0;
+    }
+    .chat-box input {
+      width: 70%;
+      padding: 14px;
+      border-radius: 10px;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">ARLA <span>AI.</span></a>
+  </header>
+
+  <main class="hero">
+    <p>YOUR AI ASSISTANT</p>
+    <h1>Chat <span>Arla.</span></h1>
+    <p>Uma nova forma de conversar com a inteligência artificial.</p>
+
+    <section class="chat-box">
+      <div id="messages">
+        <p>🤖 Olá! Eu sou a Arla. Como posso ajudar?</p>
+      </div>
+
+      <input id="message" type="text" placeholder="Escreva sua mensagem...">
+      <button onclick="sendMessage()">Enviar</button>
+    </section>
+
+    <a href="index.html">Voltar ao início</a>
+  </main>
+
+  <script>
+    function sendMessage() {
+      const input = document.getElementById("message");
+      const messages = document.getElementById("messages");
+      const text = input.value.trim();
+
+      if (!text) return;
+
+      const p = document.createElement("p");
+      p.textContent = "Você: " + text;
+      messages.appendChild(p);
+
+      const reply = document.createElement("p");
+      reply.textContent = "🤖 Arla: Esta é uma demonstração. Minha inteligência artificial será conectada em breve!";
+      messages.appendChild(reply);
+
+      input.value = "";
+    }
+  </script>
+</body>
+</html>
