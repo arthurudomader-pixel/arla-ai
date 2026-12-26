@@ -1,89 +1,65 @@
 
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Arla AI</title>
-<style>
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #101426;
-  color: white;
-  text-align: center;
-}
-header {
-  padding: 28px 15px;
-  background: #1b2340;
-}
-h1 { font-size: 38px; color: #a99cff; }
-main { padding: 25px 18px; }
-.card {
-  background: #202b49;
-  padding: 25px;
-  margin: 18px auto;
-  border-radius: 18px;
-  max-width: 420px;
-}
-button {
-  background: #8975ff;
-  color: white;
-  border: 0;
-  padding: 14px 22px;
-  border-radius: 12px;
-  font-size: 17px;
-  margin: 7px;
-}
-input {
-  padding: 13px;
-  width: 90%;
-  border-radius: 10px;
-  border: 0;
-}
-#resposta { color: #c5baff; }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arla AI — O futuro começa aqui</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <h1>✨ ARLA AI</h1>
-  <p>Sua diversão começa aqui!</p>
-</header>
 
-<main>
-  <div class="card">
-    <h2>🤖 Chat Arla</h2>
-    <p>Converse com o Arla!</p>
-    <input id="mensagem" placeholder="Escreva uma mensagem...">
-    <button onclick="conversar()">Enviar</button>
-    <p id="resposta"></p>
-  </div>
+  <header>
+    <a href="index.html" class="logo">ARLA <span>AI.</span></a>
+    <nav>
+      <a href="login.html">Entrar</a>
+      <a href="register.html" class="btn">Criar conta</a>
+    </nav>
+  </header>
 
-  <div class="card">
-    <h2>🎮 Jogos</h2>
-    <p>Escolha uma diversão!</p>
-    <button onclick="jogar()">Adivinhe o número</button>
-    <p id="jogo"></p>
-  </div>
-</main>
+  <main class="hero">
+    <p>WELCOME TO THE FUTURE OF AI</p>
 
-<script>
-function conversar() {
-  let msg = document.getElementById("mensagem").value;
-  document.getElementById("resposta").innerText =
-    msg ? "Você disse: " + msg + " 💜" :
-    "Escreva uma mensagem primeiro!";
-}
+    <h1>Conhece o futuro.<br>
+      Conhece a <span>Arla AI.</span>
+    </h1>
 
-function jogar() {
-  let numero = Math.floor(Math.random() * 5) + 1;
-  let palpite = prompt("Adivinhe um número de 1 a 5!");
-  document.getElementById("jogo").innerText =
-    Number(palpite) === numero
-    ? "Você acertou! 🎉"
-    : "O número era " + numero + ". Tente novamente!";
-}
-</script>
+    <p>
+      A tua inteligência artificial para conversar,
+      descobrir, aprender e divertir-te.
+    </p>
+
+    <div class="orb"></div>
+
+    <a href="home.html" class="btn">
+      Explorar Arla AI →
+    </a>
+
+    <p style="margin-top:20px;font-size:14px">
+      <a href="home.html">Continuar sem conta</a>
+    </p>
+  </main>
+
+  <section class="container cards">
+
+    <div class="card">
+      <h2>✦ Inteligência Artificial</h2>
+      <p>Conversa, descobre ideias e explora o mundo da IA.</p>
+      <a href="chat.html" class="btn">Conversar</a>
+    </div>
+
+    <div class="card">
+      <h2>🎮 Jogos</h2>
+      <p>Diverte-te com os jogos disponíveis na Arla AI.</p>
+      <a href="games.html" class="btn">Jogar</a>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2026 Arla AI. Todos os direitos reservados.
+  </footer>
+
 </body>
 </html>
+
